@@ -1,16 +1,9 @@
 PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
 
-..........
+Io e la mia amica Sara siamo contentissime: siamo state prese all'università!! Non vediamo l'ora di partire per Roma e iniziare una nuova vita insieme tra studio e convivenza. L'unico passo mancante è la ristrutturazione dell'appartamento che abbiamo acquistato. 
 
-A) BREVE DESCRIZIONE DELL'IDEA
-  Far si che l'appartamento sia un ambiente conforme alle esigenze della famiglia
+Avendo studiato alle superiori Gestione e Progetto, ci sono utili le conoscenze acquisite per il progetto della ristrutturazione per evitare imprevisti e per soddisfare al meglio le nostre necessità.
 
-B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE
-  Mi aspetto di creare uno studio dove poter lavorare in tranquillità per il mio nuovo lavoro e, inoltre, dar spazio alla 
-  passione per la musica, in particolare per la batteria, di mio figlio al fine di evitare diverbi con i vicini di casa a 
-  causa del rumore.
 
-C) OBIETTIVI DEL PROGETTO
-   
-
+Il Project Charter e' il primo documento redatto del progetto di ristrutturazione dell'appartamento. Ha lo scopo di aiutare il Project Manager a pensare in maniera ordinata, progressiva, e completa a tutti gli aspetti che dovranno essere affrontati. Inoltre il Project Charter e' il documento che aiuta a stabilire la comunicazione tra gli Attori principali del progetto.
 
