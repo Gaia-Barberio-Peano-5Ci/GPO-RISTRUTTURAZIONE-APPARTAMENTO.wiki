@@ -6,16 +6,37 @@ Siamo entrate in un nuovo capitolo della nostra vita: ci trasferiremo a Roma lon
 Abbiamo acquistato un appartamento nel centro della città in modo da non avere problemi con gli spostamenti, ma l'appartamento è da ristrutturare completamente perchè è in condizioni pessime.
 Noi vorremmo che l'appartamento fosse accogliente e adatto agli stili di vita di entrambe.
 
-Non e' molto grande ma vorremmo che ci fossero due stanze da letto e due bagni poichè essendo donne 
+Non e' molto grande ma vorremmo che ci fossero due stanze da letto, in modo tale da avere entrambe i nostri spazi privati, e due bagni poichè avendo entrambe gli stessi orari di lezione potremmo gestire meglio il nostro tempo.
 
-Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
+Ci piacerebbe avere una stanza dedicata allo studio dove poter studiare in piena tranquillità.
 B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE
-  Mi aspetto di creare uno studio dove poter lavorare in tranquillità per il mio nuovo lavoro e, inoltre, dar spazio alla 
-  passione per la musica, in particolare per la batteria, di mio figlio al fine di evitare diverbi con i vicini di casa a 
-  causa del rumore.
+ 1. respirare un aria fresca e giovanile
+ 2. avere diversi armadi per l'abbigliamento
+ 3. ambienti luminosi
+ 4. cucina con doppio lavello
+ 5. stanza studio con  libreria
 
 C) OBIETTIVI DEL PROGETTO
 
+- S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
+
+- M = Measurable (Misurabile) Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
+
+- A = Achievable (Raggiungibile) Resta coi piedi per terra, il tuo progetto deve essere realistico e commisurato alle risorse e alle capacità di cui disponi;
+
+- R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena, analizzando attentamente i rapporto costi/benefici del progetto che stai per intraprendere;
+
+- T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
 
 
+
+1. 2 camere da letto
+2. 2 bagni
+3. stanza studio che possa ospitare libreria
+4. n.2 armadio per camera mia
+5. n.2 armadio per camera di sara
+6. rimodernazione dell'impianto elettrico
+
+
+D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)
 
