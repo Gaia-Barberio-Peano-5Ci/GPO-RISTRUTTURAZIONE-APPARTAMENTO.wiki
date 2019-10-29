@@ -9,6 +9,7 @@ Noi vorremmo che l'appartamento fosse accogliente e adatto agli stili di vita di
 Non e' molto grande ma vorremmo che ci fossero due stanze da letto, in modo tale da avere entrambe i nostri spazi privati, e due bagni poichè avendo entrambe gli stessi orari di lezione potremmo gestire meglio il nostro tempo.
 
 Ci piacerebbe avere una stanza dedicata allo studio dove poter studiare in piena tranquillità.
+
 B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE
  1. respirare un aria fresca e giovanile
  2. avere diversi armadi per l'abbigliamento
