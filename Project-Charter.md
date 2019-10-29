@@ -41,3 +41,16 @@ C) OBIETTIVI DEL PROGETTO
 
 D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)
 
+1. committente: noi medesime
+2. Project Manager: noi medesime
+3. Architetto: studio Franceschetti
+4. Azienda edile: Impresa Edile Roma S.r.l.
+5. Finanzieri: Genitori, banca
+6. Permessi: comune e condominio
+7. Disturbati: condomini
+
+E) AMBITO DI PROGETTO
+F) ANALISI DEI RISCHI
+G) PIANO LOGICO TEMPORALE
+H) PIANO DEI COSTI
+I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI
