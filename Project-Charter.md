@@ -4,9 +4,9 @@ PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
 A) BREVE DESCRIZIONE DELL'IDEA
 Siamo entrate in un nuovo capitolo della nostra vita: ci trasferiremo a Roma lontano dalle nostre famiglie.
 Abbiamo acquistato un appartamento nel centro della città in modo da non avere problemi con gli spostamenti, ma l'appartamento è da ristrutturare completamente perchè è in condizioni pessime.
-Noi vorremmo che l'appartamento fosse accogliente e adatto all'unione dei nostri stilidi vita.
+Noi vorremmo che l'appartamento fosse accogliente e adatto agli stili di vita di entrambe.
 
-Non e' molto grande ma vorremmo che ci fossero due stanze da letto e due bagni poichè essendo donne
+Non e' molto grande ma vorremmo che ci fossero due stanze da letto e due bagni poichè essendo donne 
 
 Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
 B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE
