@@ -51,10 +51,42 @@ D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)
 
 E) AMBITO DI PROGETTO
 
+L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
+
+La parte piu' importante della definizione dell'ambito e' la Work Breakdown Structure, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremità (foglie) sono tutte le attivita' del progetto.
+
+
+
+
+
+
 F) ANALISI DEI RISCHI
+
+1. Ci potrebbero essere delle cose a cui non abbiamo pensato che potrebbero poi fare aumentare i costi e allungare i tempi
+2. Si potrebbero verificare degli imprevisti, come danni all'appartamento che potrebbero far aumentare i costi e allungare i tempi
+3. Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
+4. La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' luminoso come avevamo previsto
+
 
 G) PIANO LOGICO TEMPORALE
 
 H) PIANO DEI COSTI
 
+Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+
 I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI
+
+Si identificano le seguenti MILE STONE:
+
+1. Proposte dell'architetto
+2. Scelta del progetto da realizzare
+3. Rilascio permessi condominio e comune
+4. Inizio lavori
+5. Completamento demolizione
+6. Completamento tubature
+7. Completamento impianto elettrico
+8. Completamento muri
+9. Installazione cucina e studio
+10. Completamento stesura pavimento
+11. Completamento installazione porte e finestre
+12. Completamento installazione accessori
