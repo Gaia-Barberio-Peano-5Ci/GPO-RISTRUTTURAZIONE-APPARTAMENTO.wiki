@@ -1,7 +1,7 @@
 PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
 
 
-[BREVE DESCRIZIONE DELL'IDEA](https://github.com/gaia-barberio-peano-5c/GPO-RISTRUTTURAZIONE-APPARTAMENTO/wiki/Project-Charter/_edit)
+[BREVE DESCRIZIONE DELL'IDEA]
 
 Siamo entrate in un nuovo capitolo della nostra vita: ci trasferiremo a Roma lontano dalle nostre famiglie.
 Abbiamo acquistato un appartamento nel centro della città in modo da non avere problemi con gli spostamenti, ma l'appartamento è da ristrutturare completamente perchè è in condizioni pessime.
