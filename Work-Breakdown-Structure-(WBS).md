@@ -28,11 +28,11 @@ Il nome del progetto costituisce il tronco dell'albero, che poi si dirama nei ra
 La _somma_ di tutte le attività elementari cosi' individuate collaborano insieme a realizzare il progetto.
 Per la scomposizione di un progetto in sottoprogetti ci si deve porre le seguenti domande:
 
-__COSA?
+_COSA?_
 
 e qualche volta
 
-__COME?
+_COME?_
 
 ma non rispondiamo mai alle domande:
 
