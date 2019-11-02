@@ -1,4 +1,4 @@
-PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
+### PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
 
 Io e la mia amica Sara siamo contentissime: siamo state prese all'università!! Non vediamo l'ora di partire per Roma e iniziare una nuova vita insieme tra studio e convivenza. L'unico passo mancante è la ristrutturazione dell'appartamento che abbiamo acquistato. 
 
