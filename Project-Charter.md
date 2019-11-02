@@ -60,6 +60,8 @@ L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e 
 La parte piu' importante della definizione dell'ambito e' la Work Breakdown Structure, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremità (foglie) sono tutte le attivita' del progetto.
 
 
+***
+
 
 
 
@@ -76,7 +78,11 @@ _**G) PIANO LOGICO TEMPORALE**_
 
 _**H) PIANO DEI COSTI**_
 
+***
+
 Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+
+***
 
 _**I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
 
