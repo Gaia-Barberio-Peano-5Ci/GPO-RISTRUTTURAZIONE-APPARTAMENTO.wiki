@@ -86,7 +86,8 @@ Si identificano le seguenti MILE STONE:
 6. Completamento tubature
 7. Completamento impianto elettrico
 8. Completamento muri
-9. Installazione cucina e studio
-10. Completamento stesura pavimento
-11. Completamento installazione porte e finestre
-12. Completamento installazione accessori
+9. Installazione cucina 
+10. Installazione libreria per studio
+11. Completamento stesura pavimento
+12. Completamento installazione porte e finestre
+13. Completamento installazione accessori
