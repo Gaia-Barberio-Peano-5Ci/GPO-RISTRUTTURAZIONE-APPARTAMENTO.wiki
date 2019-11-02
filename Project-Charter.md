@@ -11,14 +11,14 @@ Non e' molto grande ma vorremmo che ci fossero due stanze da letto, in modo tale
 
 Ci piacerebbe avere una stanza dedicata allo studio dove poter studiare in piena tranquillità.
 
-B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE
+_**B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE**_
  1. respirare un aria fresca e giovanile
  2. avere diversi armadi per l'abbigliamento
  3. ambienti luminosi
  4. cucina con doppio lavello
  5. stanza studio con  libreria
 
-C) OBIETTIVI DEL PROGETTO
+_**C) OBIETTIVI DEL PROGETTO**_
 
 - S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
 
@@ -40,7 +40,7 @@ C) OBIETTIVI DEL PROGETTO
 6. rimodernazione dell'impianto elettrico
 
 
-D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)
+_**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
 
 1. committente: noi medesime
 2. Project Manager: noi medesime
@@ -50,7 +50,7 @@ D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)
 6. Permessi: comune e condominio
 7. Disturbati: condomini
 
-E) AMBITO DI PROGETTO
+_**E) AMBITO DI PROGETTO**_
 
 L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 
@@ -61,7 +61,7 @@ La parte piu' importante della definizione dell'ambito e' la Work Breakdown Stru
 
 
 
-F) ANALISI DEI RISCHI
+_**F) ANALISI DEI RISCHI**_
 
 1. Ci potrebbero essere delle cose a cui non abbiamo pensato che potrebbero poi fare aumentare i costi e allungare i tempi
 2. Si potrebbero verificare degli imprevisti, come danni all'appartamento che potrebbero far aumentare i costi e allungare i tempi
@@ -69,13 +69,13 @@ F) ANALISI DEI RISCHI
 4. La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' luminoso come avevamo previsto
 
 
-G) PIANO LOGICO TEMPORALE
+_**G) PIANO LOGICO TEMPORALE**_
 
-H) PIANO DEI COSTI
+_**H) PIANO DEI COSTI**_
 
 Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
 
-I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI
+_**I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
 
 Si identificano le seguenti MILE STONE:
 
