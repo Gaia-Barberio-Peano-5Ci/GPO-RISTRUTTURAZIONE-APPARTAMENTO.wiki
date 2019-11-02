@@ -1,7 +1,7 @@
 PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
 
 
-
+_**A) BREVE DESCRIZIONE DELL'IDEA**_
 
 Siamo entrate in un nuovo capitolo della nostra vita: ci trasferiremo a Roma lontano dalle nostre famiglie.
 Abbiamo acquistato un appartamento nel centro della città in modo da non avere problemi con gli spostamenti, ma l'appartamento è da ristrutturare completamente perchè è in condizioni pessime.
