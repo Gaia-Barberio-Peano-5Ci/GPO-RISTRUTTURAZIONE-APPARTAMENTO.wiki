@@ -31,6 +31,10 @@ _**C) OBIETTIVI DEL PROGETTO**_
 - T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
 
 
+***
+***
+
+
 
 1. 2 camere da letto
 2. 2 bagni
@@ -92,3 +96,4 @@ Si identificano le seguenti MILE STONE:
 11. Completamento stesura pavimento
 12. Completamento installazione porte e finestre
 13. Completamento installazione accessori
+***
