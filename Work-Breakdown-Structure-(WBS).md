@@ -23,22 +23,21 @@ Nel caso questi problemi più semplici risultino ancora troppo complicati, si pu
 
 _**COME SI REALIZZA**_
 
-Il nome del progetto costituisce il tronco dell'albero, che poi si dirama nei rami principali che costituiscono le macro-aree del progetto. Una volta definite le macro-aree del progetto si procede con il suddividerle in aree di dimensioni sempre piu' elementari, fino ad un livello in cui le aree finali diventano le attività elementari.
+Il nome del progetto costituisce il tronco dell'albero, che poi si dirama nei rami principali che costituiscono le macro-aree del progetto. Una volta definite le macro-aree del progetto si procede con il suddividerle in aree di dimensioni sempre più elementari, fino ad un livello in cui le aree finali diventano le attività elementari.
 
-La # somma di tutte le attività elementari cosi' individuate collaborano insieme a realizzare il progetto.
-
+La _somma_ di tutte le attività elementari cosi' individuate collaborano insieme a realizzare il progetto.
 Per la scomposizione di un progetto in sottoprogetti ci si deve porre le seguenti domande:
 
-# COSA?
+__COSA?
 
 e qualche volta
 
-# COME?
+__COME?
 
-ma non rispondimo mai alle domande:
+ma non rispondiamo mai alle domande:
 
 1. PERCHE'?
-2.CHI?
+2. CHI?
 3. QUANTO?
 4. DI CHI?
 5. QUANDO?
@@ -47,7 +46,7 @@ ma non rispondimo mai alle domande:
 
 _**STIMA DEI COSTI DEL PROGETTO**_
 
-La # somma di tutti i costi di ogni attività elementare costituisce il costo del progetto
+La _somma_ di tutti i costi di ogni attività elementare costituisce il costo del progetto
 
 _**STIMA DEI TEMPI DI ESECUZIONE**_
 
@@ -61,4 +60,4 @@ Le attività elementari avranno associate il lavoro (in termini di ore lavoro) e
 
 _**RISCHI**_
 
-La # somma dei rischi per ogni attività elementare ci fornirà la valutazione dei rischi del progetto
+La _somma_ dei rischi per ogni attività elementare ci fornirà la valutazione dei rischi del progetto
