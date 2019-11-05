@@ -63,7 +63,7 @@ La parte piu' importante della definizione dell'ambito e' la [Work Breakdown Str
 
 ***
 
-
+![Ambito di progetto](https://user-images.githubusercontent.com/56298575/68186460-7e49dc80-ffa4-11e9-9acf-e55e940792e2.png)
 
 
 
@@ -76,6 +76,8 @@ _**F) ANALISI DEI RISCHI**_
 
 
 _**G) PIANO LOGICO TEMPORALE**_
+
+![Product Development](https://user-images.githubusercontent.com/56298575/68186467-81dd6380-ffa4-11e9-8953-d33b52727c5d.png)
 
 _**H) PIANO DEI COSTI**_
 
