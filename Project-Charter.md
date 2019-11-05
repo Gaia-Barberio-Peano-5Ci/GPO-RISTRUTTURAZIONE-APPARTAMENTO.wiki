@@ -12,11 +12,11 @@ Non e' molto grande ma vorremmo che ci fossero due stanze da letto, in modo tale
 Ci piacerebbe avere una stanza dedicata allo studio dove poter studiare in piena tranquillità.
 
 _**B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE**_
- 1. respirare un aria fresca e giovanile
- 2. avere diversi armadi per l'abbigliamento
- 3. ambienti luminosi
- 4. cucina con doppio lavello
- 5. stanza studio con  libreria
+ 1. Respirare un aria fresca e giovanile
+ 2. Avere diversi armadi per l'abbigliamento
+ 3. Ambienti luminosi
+ 4. Cucina con doppio lavello
+ 5. Stanza studio con libreria
 
 _**C) OBIETTIVI DEL PROGETTO**_
 
@@ -37,16 +37,16 @@ _**C) OBIETTIVI DEL PROGETTO**_
 
 1. 2 camere da letto
 2. 2 bagni
-3. stanza studio che possa ospitare libreria
-4. n.2 armadio per camera mia
-5. n.2 armadio per camera di sara
-6. rimodernazione dell'impianto elettrico
-7. realizzato in 6 mesi
+3. Stanza studio che possa ospitare libreria
+4. N.2 armadio per camera mia
+5. N.2 armadio per camera di sara
+6. Rimodernazione dell'impianto elettrico
+7. Realizzato in 6 mesi
 
 
 _**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
 
-1. committente: noi medesime
+1. Committente: noi medesime
 2. Project Manager: noi medesime
 3. Architetto: studio Franceschetti
 4. Azienda edile: Impresa Edile Roma S.r.l.
@@ -58,7 +58,7 @@ _**E) AMBITO DI PROGETTO**_
 
 L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 
-La parte piu' importante della definizione dell'ambito e' la [Work Breakdown Structure](https://github.com/gaia-barberio-peano-5c/GPO-RISTRUTTURAZIONE-APPARTAMENTO/wiki/Work-Breakdown-Structure-(WBS)), in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremità (foglie) sono tutte le attivita' del progetto.
+La parte più importante della definizione dell'ambito e' la [Work Breakdown Structure](https://github.com/gaia-barberio-peano-5c/GPO-RISTRUTTURAZIONE-APPARTAMENTO/wiki/Work-Breakdown-Structure-(WBS)), in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremità (foglie) sono tutte le attivita' del progetto.
 
 
 ***
