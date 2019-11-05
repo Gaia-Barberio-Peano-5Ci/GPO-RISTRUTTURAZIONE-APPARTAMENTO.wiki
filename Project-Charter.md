@@ -72,8 +72,8 @@ Descrivere gli attori principali del progetto: cliente,fornitore,utilizzatori,pr
 2. **_Project Manager:_** noi medesime
 3. **_Architetto:_** studio Franceschetti
 4. **_Azienda edile:_** Impresa Edile Roma S.r.l.
-5. **_Finanzieri:_**Genitori, banca
-6. **_Permessi:_**comune e condominio
+5. **_Finanzieri:_** Genitori, banca
+6. **_Permessi:_** comune e condominio
 7. **_Disturbati:_** condomini
 
 ### _**E) AMBITO DI PROGETTO**_
