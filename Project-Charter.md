@@ -33,7 +33,7 @@ Descrizione dei motivi che spingono a intraprendere l'iniziativa. E' necessario,
 
 Descrizione del obiettivi evidenziando cosa occorre ottenere a fine progetto (scopo) per soddisfare i benefici attesi.
 Gli obiettivi attesi dovrebbero essere enunciati secondo il metodo S.M.A.R.T :
-- _**S = Specific (Specifico)_** Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
+- **_S = Specific (Specifico)_** Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
 
 - **_M = Measurable (Misurabile)_** Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
 
