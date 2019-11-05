@@ -1,7 +1,7 @@
-## PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
+#  PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
 
 
-### _**A) BREVE DESCRIZIONE DELL'IDEA**_
+##  _**A) BREVE DESCRIZIONE DELL'IDEA**_
 
 Breve descrizione dell'idea che ha generato il progetto.
 
@@ -15,7 +15,7 @@ Non e' molto grande ma vorremmo che ci fossero _**due stanze da letto**_, in mod
 
 Ci piacerebbe avere una _**stanza**_ dedicata allo _**studio**_ dove poter studiare in piena tranquillità.
 
-### _**B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE**_
+##  _**B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE**_
 
 Descrizione dei motivi che spingono a intraprendere l'iniziativa. E' necessario, se possibile, quantificare i benefici, anche per i progetti più astratti. I valori permettono agli altri attori di dare il giusto supporto al committente, a volte se non si riesce a quantificare gli obbiettivi vuol dire che l'idea è ancora non è pronta.
 
@@ -29,7 +29,7 @@ Descrizione dei motivi che spingono a intraprendere l'iniziativa. E' necessario,
  - Stanza studio con libreria
  - Avere diversi armadi per l'abbigliamento
 
-### _**C) OBIETTIVI DEL PROGETTO**_
+##  _**C) OBIETTIVI DEL PROGETTO**_
 
 Descrizione del obiettivi evidenziando cosa occorre ottenere a fine progetto (scopo) per soddisfare i benefici attesi.
 Gli obiettivi attesi dovrebbero essere enunciati secondo il metodo S.M.A.R.T :
@@ -62,7 +62,7 @@ Il **_budget_** può essere variabile, ma le spese non possono superare i 65'000
 
 
 
-### _**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
+ ## _**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
 
 Descrivere gli attori principali del progetto: cliente,fornitore,utilizzatori,project manager,altri ancora.
 
@@ -76,7 +76,7 @@ Descrivere gli attori principali del progetto: cliente,fornitore,utilizzatori,pr
 6. **_Permessi:_** comune e condominio
 7. **_Disturbati:_** condomini
 
-### _**E) AMBITO DI PROGETTO**_
+##  _**E) AMBITO DI PROGETTO**_
 
 L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 
@@ -89,7 +89,7 @@ La parte più importante della definizione dell'ambito e' la [Work Breakdown Str
 
 
 
-### _**F) ANALISI DEI RISCHI**_
+##  _**F) ANALISI DEI RISCHI**_
 
 Definizione dei rischi di progetto sulla base della raccolta delle informazioni realizzate sopratutto dagli operatori commerciali. Questo elemento iniziale è fondamentale perchè è il punto di partenza per l'analisi dei rischi sviluppata successivamente.
 
@@ -106,7 +106,7 @@ I seguenti punti sono i probabili rischi che potrei incontrare:
 
 
 
-### _**G) PIANO LOGICO TEMPORALE**_
+ ## _**G) PIANO LOGICO TEMPORALE**_
 
 Predisposizione di un gantt di progetto iniziale necessario sopratutto per definire i tempi globali di realizzazione.
 
@@ -114,7 +114,7 @@ Predisposizione di un gantt di progetto iniziale necessario sopratutto per defin
 
 ![Product Development](https://user-images.githubusercontent.com/56298575/68186467-81dd6380-ffa4-11e9-8953-d33b52727c5d.png)
 
-### _**H) PIANO DEI COSTI**_
+ ## _**H) PIANO DEI COSTI**_
 
 Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una _**stima dei costi**_ delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una _**riserva**_ per gli imprevisti e per le attività a cui non ho pensato. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
 
