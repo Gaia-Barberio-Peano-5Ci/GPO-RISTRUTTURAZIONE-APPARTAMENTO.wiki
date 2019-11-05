@@ -22,12 +22,12 @@ Descrizione dei motivi che spingono a intraprendere l'iniziativa. E' necessario,
 
 ***
 
- 1. Respirare un aria fresca e giovanile
- 2. Avere spazio personale per entrambe (es. camere da letto, bagni..)
- 3. Ambienti luminosi
- 4. Cucina con doppio lavello
- 5. Stanza studio con libreria
- 6. Avere diversi armadi per l'abbigliamento
+ - Respirare un aria fresca e giovanile
+ - Avere spazio personale per entrambe (es. camere da letto, bagni..)
+ - Ambienti luminosi
+ - Cucina con doppio lavello
+ - Stanza studio con libreria
+ - Avere diversi armadi per l'abbigliamento
 
 ### _**C) OBIETTIVI DEL PROGETTO**_
 
@@ -48,17 +48,17 @@ Gli obiettivi attesi dovrebbero essere enunciati secondo il metodo S.M.A.R.T :
 
 
 
-1. 2 camere da letto
-2. 2 bagni
-3. Stanza studio che possa ospitare libreria
-4. N.2 armadio per camera mia
-5. N.2 armadio per camera di sara
-6. Rimodernazione dell'impianto elettrico
+- 2 camere da letto
+- 2 bagni
+- Stanza studio che possa ospitare libreria
+- N.2 armadio per camera mia
+- N.2 armadio per camera di sara
+- Rimodernazione dell'impianto elettrico
 
 
 Il progetto di ristrutturazione dovrà essere finito entro _**6 mesi**_, che corrisponde alla data del trasloco.
 
-Il **_budget_** può essere variabile, ma le spese non possono superare i 60'000€.
+Il **_budget_** può essere variabile, ma le spese non possono superare i 65'000€.
 
 
 
@@ -120,15 +120,17 @@ Partendo dalla lista delle attività come definito nell'ambito del progetto, pos
 
 ***
 
-- Consultando l'architetto Franceschetti, posso stimare che il costo stimato per la planimetria aggiornata in base alle mie esigenze sia intorno ai 2'500€;
-- Dopo varie ricerche posso affermare che la rimodernazione di interni ha un costo medio di 11.000€;
-- Chiedendo un preventivo all'Impresa Edile Roma S.r.l, il costo medio di una ristrutturazione è 
+- Consultando l'architetto Franceschetti, posso stimare che il costo per la planimetria aggiornata in base alle mie esigenze sia intorno ai 3.500€;
+- Dopo varie ricerche posso affermare che la rimodernazione dell'impianto elettrico ha un costo medio di 2.000€;
+- Chiedendo un preventivo all'Impresa Edile Roma S.r.l, il costo medio di una ristrutturazione è 30'000€
+- La creazione della stanza dedicata allo studio con biblioteca potrebbe costarmi 2'000€;
+- La creazione di due bagni e di due camere da letto con le specifiche caratteristiche, dovrebbe costare mediamente intorno ai 12'500€
+- Il costo stimato della cucina con relativo montaggio è pari a 5'000€ 
 
-Oltretutto, necessito di uno studio con caratteristiche specifiche, che mi porterebbe a una spesa stimata di 2'500€;
-La creazione di un bagno e di una camera da letto per gli ospiti, dovrebbe costare mediamente intorno ai 9'500€;
-Il fondo di riserva destinato agli incidenti e a spese impreviste avrà un saldo iniziale di 5'000€.
+Il _
+fondo di riserva_ destinato agli incidenti e a spese impreviste avrà di 10'000€.
 
-In totale, le spese stimate saranno di 27'000€.
+In totale le spese stimate saranno di 55'000€.
 
 ### _**I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
 
@@ -146,9 +148,15 @@ Si identificano le seguenti MILE STONE:
 6. Completamento tubature
 7. Completamento impianto elettrico
 8. Completamento muri
-9. Installazione cucina 
-10. Installazione libreria per studio
-11. Completamento stesura pavimento
-12. Completamento installazione porte e finestre
-13. Completamento installazione accessori
+9. Completamento stesura pavimenti
+10. Installazione cucina 
+11. Installazione libreria per studio
+12. Completamento stanze da letto e bagni
+13. Completamento installazione porte e finestre
+14. Completamento installazione accessori
+15. Fine lavori
+16. Comparazione con risultati attesi
+17. Chiusura progetto
 
+
+***
