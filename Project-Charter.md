@@ -13,7 +13,7 @@ Noi vorremmo che l'appartamento fosse _**accogliente**_ e adatto agli stili di v
 
 Non e' molto grande ma vorremmo che ci fossero _**due stanze da letto**_, in modo tale da avere entrambe i nostri spazi privati, e _**due bagni**_ poichè avendo entrambe gli stessi orari di lezione potremmo gestire meglio il nostro tempo.
 
-Ci piacerebbe avere una **stanza** dedicata allo **studio** dove poter studiare in piena tranquillità.
+Ci piacerebbe avere una _**stanza**_ dedicata allo _**studio**_ dove poter studiare in piena tranquillità.
 
 ### _**B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE**_
 
