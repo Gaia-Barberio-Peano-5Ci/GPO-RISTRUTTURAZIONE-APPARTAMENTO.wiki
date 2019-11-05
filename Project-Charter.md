@@ -58,13 +58,13 @@ Gli obiettivi attesi dovrebbero essere enunciati secondo il metodo S.M.A.R.T :
 
 Il progetto di ristrutturazione dovrà essere finito entro _**6 mesi**_, che corrisponde alla data del trasloco.
 
-Il **_budget_** può essere variabile, ma le spese non possono superare i 20'000€.
+Il **_budget_** può essere variabile, ma le spese non possono superare i 60'000€.
 
 
 
 ### _**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
 
-Descrivere gli attori principali del progetto: cliente, fornitore,utilizzatori, project manager, altri ancora.
+Descrivere gli attori principali del progetto: cliente,fornitore,utilizzatori,project manager,altri ancora.
 
 ***
 
@@ -94,11 +94,16 @@ La parte più importante della definizione dell'ambito e' la [Work Breakdown Str
 Definizione dei rischi di progetto sulla base della raccolta delle informazioni realizzate sopratutto dagli operatori commerciali. Questo elemento iniziale è fondamentale perchè è il punto di partenza per l'analisi dei rischi sviluppata successivamente.
 
 ***
+I seguenti punti sono i probabili rischi che potrei incontrare:
 
-1. Ci potrebbero essere delle cose a cui non abbiamo pensato che potrebbero poi fare aumentare i costi e allungare i tempi
-2. Si potrebbero verificare degli imprevisti, come danni all'appartamento che potrebbero far aumentare i costi e allungare i tempi
-3. Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
-4. La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' luminoso come avevamo previsto
+- A seguito di incidenti lavorativi o imprevisti potrebbero aumentare i costi ed allungare i tempi
+- Aggiunta di una o più attori nell'elenco degli stakeholders
+- Allungare i tempi a seguito del ritardo dei permessi 
+- Identificazione di un problema in ritardo
+- Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
+- Costi elevati per alle mie aspettative (piano dei costi)
+- La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' luminoso come avevamo previsto
+
 
 
 ### _**G) PIANO LOGICO TEMPORALE**_
@@ -111,9 +116,19 @@ Predisposizione di un gantt di progetto iniziale necessario sopratutto per defin
 
 ### _**H) PIANO DEI COSTI**_
 
-Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
+Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una _**stima dei costi**_ delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una _**riserva**_ per gli imprevisti e per le attività a cui non ho pensato. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
 
 ***
+
+- Consultando l'architetto Franceschetti, posso stimare che il costo stimato per la planimetria aggiornata in base alle mie esigenze sia intorno ai 2'500€;
+- Dopo varie ricerche posso affermare che la rimodernazione di interni ha un costo medio di 11.000€;
+- Chiedendo un preventivo all'Impresa Edile Roma S.r.l, il costo medio di una ristrutturazione è 
+
+Oltretutto, necessito di uno studio con caratteristiche specifiche, che mi porterebbe a una spesa stimata di 2'500€;
+La creazione di un bagno e di una camera da letto per gli ospiti, dovrebbe costare mediamente intorno ai 9'500€;
+Il fondo di riserva destinato agli incidenti e a spese impreviste avrà un saldo iniziale di 5'000€.
+
+In totale, le spese stimate saranno di 27'000€.
 
 ### _**I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
 
