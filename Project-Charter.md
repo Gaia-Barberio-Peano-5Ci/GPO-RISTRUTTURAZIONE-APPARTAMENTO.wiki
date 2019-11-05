@@ -96,6 +96,7 @@ Definizione dei rischi di progetto sulla base della raccolta delle informazioni 
 
 
 _**G) PIANO LOGICO TEMPORALE**_
+
 Predisposizione di un gantt di progetto iniziale necessario sopratutto per definire i tempi globali di realizzazione.
 
 ***
