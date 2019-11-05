@@ -41,6 +41,7 @@ _**C) OBIETTIVI DEL PROGETTO**_
 4. n.2 armadio per camera mia
 5. n.2 armadio per camera di sara
 6. rimodernazione dell'impianto elettrico
+7. realizzato in 6 mesi
 
 
 _**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
