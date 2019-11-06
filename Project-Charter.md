@@ -127,7 +127,7 @@ Partendo dalla lista delle attività come definito nell'ambito del progetto, pos
 - La creazione di due bagni e di due camere da letto con le specifiche caratteristiche, dovrebbe costare mediamente intorno ai 12'500€
 - Il costo stimato della cucina con relativo montaggio è pari a 5'000€ 
 
-Il _fondo di riserva_ destinato agli incidenti e a spese impreviste avrà di 10'000€.
+Il _fondo di riserva_ destinato agli incidenti e a spese impreviste sarà di 10'000€.
 
 In totale le spese stimate saranno di 55'000€.
 
