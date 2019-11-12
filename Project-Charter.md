@@ -112,7 +112,7 @@ Predisposizione di un gantt di progetto iniziale necessario sopratutto per defin
 
 ***
 
-![Product Development](https://user-images.githubusercontent.com/56298575/68186467-81dd6380-ffa4-11e9-8953-d33b52727c5d.png)
+![Product-Development](https://user-images.githubusercontent.com/56298575/68652673-46a1de00-052a-11ea-9c6c-52be6718baaf.png)
 
  ## _**H) PIANO DEI COSTI**_
 
